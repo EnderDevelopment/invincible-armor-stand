@@ -1,0 +1,25 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "enderdev:display_armor_stand",
+      "materials": {
+        "default": "armor_stand",
+        "armor": "armor_stand"
+      },
+      "textures": {
+        "default": "textures/entity/armor_stand/armor_stand",
+        "armor": "textures/entity/armor_stand/armor_stand_overlay"
+      },
+      "geometry": {
+        "default": "geometry.armor_stand",
+        "armor": "geometry.armor_stand_armor"
+      },
+      "render_controllers": ["controller.render.armor_stand"],
+      "spawn_egg": {
+        "base_color": "#8a6b46",
+        "overlay_color": "#d8c19a"
+      }
+    }
+  }
+}
